@@ -1,5 +1,5 @@
 Welcome to the kakeibo wiki!
 ====
 
-* [tables]
+* [tables](table)
 
